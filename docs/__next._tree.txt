@@ -1,0 +1,3 @@
+:HL["/surum/_next/static/css/47f5882ff960784b.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"6e4yUZ7Mucfk8kMLL5esi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
